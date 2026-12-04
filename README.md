@@ -33,4 +33,4 @@ This project deploys a secure cloud infrastructure on AWS using Terraform (Infra
 Building this project taught me how to automate secure cloud infrastructure using Terraform. I learned how KMS encryption works at rest, how to properly lock down S3 buckets to prevent data breaches, and how to design a VPC with security-first network architecture.
 
 ## Author
-Michael Olu-Ajayi — Aspiring Cloud Security Engineer
+[Michael Olu-Ajayi](https://www.linkedin.com/in/michael-oluajayi/) | Cloud Security | CompTIA Security+
